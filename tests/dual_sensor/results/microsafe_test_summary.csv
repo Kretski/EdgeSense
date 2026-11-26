@@ -1,0 +1,8 @@
+scenario,cycles,fault_first_cycle,injection_cycle,detection_cycles_after_injection,false_alarm_cycles,penalty_saturated_cycles,safe_action_finite,safe_action_within_limits,fault_at_end
+normal,300,,,,0,0,True,True,0
+violent_motion,300,,,,0,15,True,True,0
+freeze_A,300,105,100,5,0,0,True,True,1
+freeze_B,300,104,100,4,0,0,True,True,1
+stuck_zero_B,300,104,100,4,0,0,True,True,1
+disconnect_A,300,100,100,0,0,200,True,True,1
+disconnect_B,300,100,100,0,0,200,True,True,1

@@ -193,3 +193,23 @@ free to use with attribution.
 Contact: kretski1@gmail.com · github.com/Kretski
 
 This repository is not MIT-licensed.
+
+## Dual-Sensor Fault Detection and Runtime Protection
+
+EdgeSense includes an experimental dual-gyroscope implementation for
+STM32F401 and two MPU6050 sensors.
+
+The module combines:
+- EdgeSense sensor-data monitoring
+- MicroSafeRL adaptive runtime protection
+- Additional frozen-value and stuck-at-zero fault checks
+- Fault escalation and sensor reinitialization attempts
+
+Host-side synthetic tests cover normal operation, violent motion,
+frozen sensor readings, stuck-zero behavior, and invalid sensor data.
+
+**Validation status:** Synthetic host-side tests pass. Physical I2C
+fault injection, hardware recovery, and real-time MCU measurements
+remain to be validated.
+
+See [Dual-Sensor documentation](tests/dual_sensor/README.md).
